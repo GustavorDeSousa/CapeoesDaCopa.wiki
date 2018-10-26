@@ -1,1 +1,2 @@
 Aplicativo para estudo de leitura de arquivos JSON em Swift, o aplicativo faz uma leitura de dados sobre as antigas copas utilizando TableViewController e Consumindo arquivo JSON
+![](/Users/gustavodesousa/Desktop/Screen Shot 2018-10-26 at 06.18.33.png)
